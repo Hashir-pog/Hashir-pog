@@ -24,7 +24,7 @@
 <tr>
 <td width="33%" valign="top"><h3>Role fit</h3><p>Frontend or full-stack engineer · C++ · JavaScript · Assembly</p></td>
 <td width="33%" valign="top"><h3>Public proof</h3><p>7 repositories · 0 stars</p></td>
-<td width="33%" valign="top"><h3>Momentum</h3><p>172 contributions · 20 active days</p></td>
+<td width="33%" valign="top"><h3>Momentum</h3><p>432 contributions · 196 active days</p></td>
 </tr>
 </table>
 
@@ -36,7 +36,7 @@
 <tr>
 <td width="25%" align="center"><strong>7</strong><br /><sub>Repositories</sub></td>
 <td width="25%" align="center"><strong>0</strong><br /><sub>Stars</sub></td>
-<td width="25%" align="center"><strong>172</strong><br /><sub>Contributions</sub></td>
+<td width="25%" align="center"><strong>432</strong><br /><sub>Contributions</sub></td>
 <td width="25%" align="center"><strong>2</strong><br /><sub>Followers</sub></td>
 </tr>
 </table>
